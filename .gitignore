@@ -1,0 +1,22 @@
+# Node
+node_modules/
+dist/
+
+# Java
+target/
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Local secrets
+application-local.properties
